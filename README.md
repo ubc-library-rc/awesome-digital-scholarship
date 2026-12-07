@@ -37,6 +37,7 @@ Some tools for digital scholarship work:
   - [Library Carpentry](https://librarycarpentry.org/) - Software and data skills for people working in library- and information-related roles
 - [The Programming Historian](https://programminghistorian.org/) - Novice-friendly, peer-reviewed tutorials that help humanists learn a wide range of digital tools, techniques, and workflows to facilitate research and teaching
 - [TimelineJS](https://timeline.knightlab.com/) - Easy-to-make, beautiful timelines
+- [TwinRead](https://twinread.cloud/en/pubmed-reading?utm_source=ubc-library-rc&utm_medium=directory&utm_campaign=pubmed-reading) - Chrome extension for bilingual reading of PubMed and PubMed Central articles, with open full-text lookup and citation export.
 
 ## Identity management
 
